@@ -8,8 +8,13 @@
 		"dev": "webpack-dev-server --config-name development"
 	},
 	"dependencies": {
+		"@tweenjs/tween.js": "^25.0.0",
+		"@types/matter-js": "^0.20.2",
 		"address": "^1.1.2",
+		"matter-js": "^0.20.0",
+		"pixi-viewport": "^6.0.3",
 		"pixi.js": "^8.0.5",
+		"tweenjs": "^1.0.2",
 		"webpack": "^5.90.3",
 		"webpack-cli": "^5.1.4",
 		"webpack-dev-server": "^5.0.2"
